@@ -2,9 +2,6 @@
 
 Dieses Repository enthält ausschließlich den gebauten Stand der Angular-App. Der Quellcode bleibt separat in [weissluki/bleckla](https://github.com/weissluki/bleckla).
 
-## GitHub Pages aktivieren
-
-In den Repository-Einstellungen unter **Pages** als Quelle **Deploy from a branch**, Branch **main** und Ordner **/(root)** auswählen. Die Website ist anschließend unter <https://weissluki.github.io/bleckl2/> erreichbar.
 
 ## Website aktualisieren
 
